@@ -1,0 +1,37 @@
+<view class="page">
+  <view class="screen-header">
+    <view>
+      <view class="kicker">{{chefTitle}} · 接单中</view>
+      <view class="title">本周家常菜</view>
+      <view class="subtitle" wx:if="{{chefSubtitle}}">{{chefSubtitle}}</view>
+    </view>
+    <view class="top-bubble">享</view>
+  </view>
+  <view class="tabs">
+    <view class="tab" wx:for="{{categories}}" wx:key="*this">{{item}}</view>
+  </view>
+  <view wx:if="{{loading}}" class="empty">加载中</view>
+  <view wx:elif="{{dishes.length === 0}}" class="empty">暂无上架菜品</view>
+  <view wx:else class="dish-list">
+    <view class="dish-item" wx:for="{{dishes}}" wx:key="id">
+      <image class="dish-image" src="{{item.imageUrl}}" mode="aspectFill" wx:if="{{item.imageUrl}}" />
+      <view class="dish-image placeholder" wx:else>{{item.thumbText}}</view>
+      <view class="dish-content">
+        <view class="dish-tag">{{item.categoryLabel}}</view>
+        <view class="dish-name">{{item.name}}</view>
+        <view class="dish-note">{{item.displayNote}}</view>
+        <view class="dish-price">{{item.portionNote || item.price || '家庭份 / 份'}}</view>
+      </view>
+      <button class="icon-button" data-dish-id="{{item.id}}" catchtap="addDish">+</button>
+    </view>
+  </view>
+  <view class="cart-bar">
+    <view class="cart-copy">点菜单已选 {{cartCount}} 道菜</view>
+    <button class="cart-button" bindtap="goCart">去下单</button>
+  </view>
+  <view class="bottom-nav">
+    <view class="nav-item active"><text class="nav-icon">⌂</text>菜单</view>
+    <view class="nav-item" bindtap="goCart"><text class="nav-icon">☷</text>订单</view>
+    <view class="nav-item"><text class="nav-icon">○</text>我的</view>
+  </view>
+</view>

@@ -1,0 +1,65 @@
+.auth-page {
+  padding: 0;
+}
+
+.hero {
+  height: 360px;
+  padding: 91px 37px 0;
+  background: #e4f0e7;
+}
+
+.brand-mark {
+  width: 66px;
+  height: 66px;
+  border-radius: 33px;
+  background: #2e7865;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 66px;
+  text-align: center;
+}
+
+.hero-title {
+  margin-top: 26px;
+  color: #23322f;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 37px;
+}
+
+.highlight {
+  display: block;
+}
+
+.hero-copy {
+  width: 270px;
+  margin-top: 43px;
+  color: #668275;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.welcome-card {
+  padding: 37px 23px 0;
+}
+
+.card-title {
+  color: #668275;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.card-heading {
+  margin-top: 7px;
+  color: #23322f;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+.login-button {
+  width: 100%;
+  margin-top: 30px;
+}

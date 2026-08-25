@@ -1,0 +1,63 @@
+<view class="page">
+  <view class="screen-header">
+    <view>
+      <view class="kicker">早上好，林阿姨</view>
+      <view class="title">{{displayTitle}}</view>
+    </view>
+    <view class="top-bubble">我</view>
+  </view>
+  <view wx:if="{{loading}}" class="empty">加载中</view>
+  <view class="today-card">
+    <view>
+      <view class="today-label">今日待处理订单</view>
+      <view class="today-number">01</view>
+      <view class="today-sub">今日已接单 5 笔</view>
+    </view>
+    <view class="today-rate">接单率 100%</view>
+  </view>
+  <view class="section new-order-title">
+    <view class="kicker">需要你确认</view>
+    <view class="title section-title">新订单</view>
+  </view>
+  <view class="order-preview" bindtap="goOrders">
+    <view class="order-top">
+      <view class="status-dot"></view>
+      <view class="order-status">待接单</view>
+      <view class="order-time">今天 16:42</view>
+    </view>
+    <view class="order-user">
+      <view class="guest-avatar">小</view>
+      <view>
+        <view class="guest-name">小雅</view>
+        <view class="order-no">FM20260824018</view>
+      </view>
+    </view>
+    <view class="order-items">
+      <view>梅干菜扣肉 x 1</view>
+      <view>玉米排骨汤 x 1</view>
+    </view>
+    <view class="order-note">备注：少盐，家里老人吃</view>
+    <view class="order-actions">
+      <button class="secondary-button">暂不接单</button>
+      <button class="primary-button">确认接单</button>
+    </view>
+  </view>
+  <view class="quick-title">快捷管理</view>
+  <view class="action-grid">
+    <button class="action dish-action" bindtap="goDishes">
+      <view class="action-icon">菜</view>
+      <view class="action-title">我的菜品</view>
+      <view class="action-copy">上架、编辑、上传图片</view>
+    </button>
+    <button class="action guest-action" bindtap="goBindings">
+      <view class="action-icon">客</view>
+      <view class="action-title">绑定食客</view>
+      <view class="action-copy">复制绑定码</view>
+    </button>
+  </view>
+  <view class="bottom-nav">
+    <view class="nav-item active"><text class="nav-icon">⌂</text>菜单</view>
+    <view class="nav-item" bindtap="goOrders"><text class="nav-icon">☷</text>订单</view>
+    <view class="nav-item"><text class="nav-icon">○</text>我的</view>
+  </view>
+</view>

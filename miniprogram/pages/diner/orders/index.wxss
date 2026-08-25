@@ -1,0 +1,110 @@
+.order-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.tab {
+  min-width: 56px;
+  height: 24px;
+  padding: 0 14px;
+  border-radius: 12px;
+  background: #f1eee6;
+  color: #82908a;
+  font-size: 10px;
+  line-height: 24px;
+  text-align: center;
+}
+
+.tab.active {
+  background: #2e7865;
+  color: #ffffff;
+}
+
+.order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.order-item {
+  box-sizing: border-box;
+  width: 349px;
+  min-height: 126px;
+  padding: 17px 14px 14px;
+  border: 1px solid #edf0eb;
+  border-radius: 18px;
+  background: #ffffff;
+}
+
+.order-header {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  background: #e1a052;
+}
+
+.done .status-dot {
+  background: #2e7865;
+}
+
+.status {
+  color: #23322f;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 14px;
+}
+
+.order-no {
+  margin-left: auto;
+  color: #82908a;
+  font-size: 10px;
+  line-height: 12px;
+}
+
+.order-title {
+  margin-top: 18px;
+  color: #23322f;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 14px;
+}
+
+.summary {
+  margin-top: 8px;
+  color: #23322f;
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.order-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.ghost-button,
+.detail-button {
+  width: 145px;
+  height: 32px;
+  margin: 0;
+  border-radius: 8px;
+  font-size: 11px;
+  line-height: 32px;
+}
+
+.ghost-button {
+  background: #e4f0e7;
+  color: #2e7865;
+}
+
+.detail-button {
+  background: #2e7865;
+  color: #ffffff;
+}

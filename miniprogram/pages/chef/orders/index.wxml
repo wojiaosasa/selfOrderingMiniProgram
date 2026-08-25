@@ -1,0 +1,31 @@
+<view class="page">
+  <view class="screen-header">
+    <view class="kicker">厨房订单</view>
+    <view class="title">待处理订单</view>
+    <view class="top-bubble">我</view>
+  </view>
+  <view class="order-tabs">
+    <view class="tab active">待接单</view>
+    <view class="tab">制作中</view>
+    <view class="tab">已完成</view>
+  </view>
+  <view wx:if="{{loading}}" class="empty">加载中</view>
+  <view wx:elif="{{orders.length === 0}}" class="empty">暂无订单</view>
+  <view wx:else class="order-list">
+    <view class="order-item" wx:for="{{orders}}" wx:key="id" data-order-id="{{item.id}}" bindtap="goDetail">
+      <view class="order-header">
+        <view class="status-dot"></view>
+        <view class="status">{{item.statusText}}</view>
+        <view class="order-no">{{item.orderNo}}</view>
+      </view>
+      <view class="order-title">{{item.primaryName}}</view>
+      <view class="summary">{{item.summary}}</view>
+      <view class="meta">{{item.totalText}}</view>
+    </view>
+  </view>
+  <view class="bottom-nav">
+    <view class="nav-item"><text class="nav-icon">⌂</text>工作台</view>
+    <view class="nav-item active"><text class="nav-icon">☷</text>订单</view>
+    <view class="nav-item"><text class="nav-icon">○</text>我的</view>
+  </view>
+</view>

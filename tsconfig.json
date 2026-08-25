@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "types": ["miniprogram-api-typings"],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["miniprogram/*"]
+    },
+    "skipLibCheck": true,
+    "noEmit": false,
+    "outDir": "miniprogram",
+    "rootDir": "miniprogram",
+    "removeComments": true,
+    "sourceMap": false
+  },
+  "include": ["miniprogram/**/*.ts"],
+  "exclude": ["node_modules/**", "tests/**"]
+}

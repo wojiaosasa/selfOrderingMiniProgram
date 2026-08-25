@@ -1,0 +1,28 @@
+<view class="page">
+  <view class="screen-header">
+    <view class="kicker">厨房设置</view>
+    <view class="title">绑定食客</view>
+    <view class="top-bubble">享</view>
+  </view>
+  <view class="code-card">
+    <view class="code-label">我的绑定码</view>
+    <view class="code" bindtap="copyBindingCode">{{bindingCode || '加载中'}}</view>
+    <view class="code-actions">
+      <button class="copy-button" bindtap="copyBindingCode">复制绑定码</button>
+      <button class="share-button">分享给食客</button>
+    </view>
+  </view>
+  <view class="list-title">已绑定食客</view>
+  <view wx:if="{{loading}}" class="empty">加载中</view>
+  <view wx:elif="{{diners.length === 0}}" class="empty">暂无食客绑定</view>
+  <view wx:else class="diner-list">
+    <view class="diner-item" wx:for="{{diners}}" wx:key="id">
+      <view class="avatar">{{item.displayInitial}}</view>
+      <view class="diner-main">
+        <view class="diner-name">{{item.diner.nickname || '食客'}}</view>
+        <view class="diner-phone">{{item.primaryText}}</view>
+      </view>
+    </view>
+  </view>
+  <view class="hint-card">绑定后食客才能查看菜单和下单，MVP 默认自动通过，后续可扩展手动审核。</view>
+</view>

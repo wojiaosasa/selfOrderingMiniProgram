@@ -1,0 +1,12 @@
+<view class="page auth-page">
+  <view class="hero">
+    <view class="brand-mark">厨</view>
+    <view class="hero-title">今天吃点<text class="highlight">家里的味道</text></view>
+    <view class="hero-copy">面向家庭、熟人圈、小型私厨的微信点菜小程序。</view>
+  </view>
+  <view class="welcome-card">
+    <view class="card-title">欢迎回来</view>
+    <view class="card-heading">选择你的使用身份</view>
+    <button class="primary-button login-button" loading="{{loading}}" disabled="{{loading}}" bindtap="handleLogin">微信登录</button>
+  </view>
+</view>
