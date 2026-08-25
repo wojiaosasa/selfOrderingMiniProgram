@@ -1,0 +1,26 @@
+{
+  "pages": [
+    "pages/auth/login/index",
+    "pages/auth/role/index",
+    "pages/chef/dashboard/index",
+    "pages/chef/dishes/index",
+    "pages/chef/dish-edit/index",
+    "pages/chef/bindings/index",
+    "pages/chef/orders/index",
+    "pages/chef/order-detail/index",
+    "pages/diner/home/index",
+    "pages/diner/bind-chef/index",
+    "pages/diner/menu/index",
+    "pages/diner/cart/index",
+    "pages/diner/orders/index",
+    "pages/diner/order-detail/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "家庭点菜",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#fbfaf6"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

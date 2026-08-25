@@ -1,0 +1,117 @@
+.detail-header {
+  margin-bottom: 28px;
+}
+
+.back-mark {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 28px;
+  color: #2e7865;
+  font-size: 26px;
+  line-height: 24px;
+}
+
+.diner-card,
+.summary-card,
+.timeline-card,
+.note-card {
+  box-sizing: border-box;
+  width: 349px;
+  margin-bottom: 16px;
+  border: 1px solid #edf0eb;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.diner-card {
+  display: flex;
+  align-items: center;
+  height: 68px;
+  padding: 13px 14px;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  margin-right: 12px;
+  border-radius: 19px;
+  background: #fff0d9;
+  color: #b98532;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 38px;
+  text-align: center;
+}
+
+.diner-main {
+  min-width: 0;
+  flex: 1;
+}
+
+.name {
+  color: #23322f;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+.meta,
+.item-meta {
+  color: #82908a;
+  font-size: 10px;
+  line-height: 15px;
+}
+
+.status-tag {
+  padding: 5px 11px;
+  border-radius: 10px;
+  background: #fff0d9;
+  color: #b98532;
+  font-size: 10px;
+}
+
+.summary-card {
+  min-height: 132px;
+  padding: 18px;
+}
+
+.card-title {
+  margin-bottom: 14px;
+  color: #23322f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.item {
+  margin-bottom: 14px;
+}
+
+.item-name {
+  color: #23322f;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 14px;
+}
+
+.timeline-card {
+  padding: 17px 18px;
+  background: #e4f0e7;
+  border-color: #e4f0e7;
+}
+
+.timeline-text,
+.note-card {
+  color: #668275;
+  font-size: 11px;
+  line-height: 17px;
+}
+
+.note-card {
+  padding: 14px 18px;
+}
+
+.secondary-button {
+  height: 44px;
+  margin-top: 24px;
+  border-radius: 8px;
+}

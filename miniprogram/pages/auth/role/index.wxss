@@ -1,0 +1,131 @@
+.role-page {
+  padding: 0;
+}
+
+.hero {
+  height: 360px;
+  padding: 91px 37px 0;
+  background: #e4f0e7;
+}
+
+.brand-mark {
+  width: 66px;
+  height: 66px;
+  border-radius: 33px;
+  background: #2e7865;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 66px;
+  text-align: center;
+}
+
+.hero-title {
+  margin-top: 26px;
+  color: #23322f;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 37px;
+}
+
+.highlight {
+  display: block;
+}
+
+.hero-copy {
+  width: 270px;
+  margin-top: 43px;
+  color: #668275;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.role-content {
+  padding: 37px 23px 40px;
+}
+
+.role-header {
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  margin-bottom: 7px;
+  color: #668275;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 19px;
+}
+
+.role-card {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 86px;
+  margin: 0 0 16px;
+  padding: 0 15px 0 18px;
+  border: 1px solid #edf0eb;
+  border-radius: 22px;
+  background: #ffffff;
+  text-align: left;
+}
+
+.chef-card {
+  background: #2e7865;
+  color: #ffffff;
+}
+
+.role-icon {
+  width: 48px;
+  height: 48px;
+  margin-right: 14px;
+  border-radius: 24px;
+  background: #5f9b89;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 48px;
+  text-align: center;
+}
+
+.diner-icon {
+  background: #fff0d9;
+  color: #b8793e;
+}
+
+.role-text {
+  flex: 1;
+}
+
+.role-title {
+  color: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 23px;
+}
+
+.role-copy {
+  margin-top: 5px;
+  color: #c7ded6;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.diner-card .role-copy {
+  color: #82908a;
+}
+
+.arrow {
+  color: currentColor;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.privacy-note {
+  margin-top: 26px;
+  padding: 18px 28px;
+  border-radius: 16px;
+  background: #f1eee6;
+  color: #668275;
+  font-size: 12px;
+  line-height: 16px;
+}

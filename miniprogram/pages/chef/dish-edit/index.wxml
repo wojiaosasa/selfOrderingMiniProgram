@@ -1,0 +1,28 @@
+<view class="page">
+  <view class="back">‹</view>
+  <view class="title edit-title">{{title}}</view>
+  <view wx:if="{{loading}}" class="empty">加载中</view>
+  <view wx:else>
+    <view class="image-field" bindtap="chooseImage">
+      <image wx:if="{{form.imageUrl}}" class="dish-image" src="{{form.imageUrl}}" mode="aspectFill" />
+      <view wx:else class="image-placeholder">{{uploading ? '上传中' : '上传菜品图片'}}</view>
+    </view>
+    <view class="field-label">菜品名称</view>
+    <input class="field" placeholder="菜品名称" value="{{form.name}}" bindinput="handleNameInput" />
+    <view class="field-label">分类</view>
+    <picker mode="selector" range="{{categories}}" value="{{categoryIndex}}" bindchange="handleCategoryChange">
+      <view class="field picker-field">{{categories[categoryIndex]}}</view>
+    </picker>
+    <view class="field-label">做法说明</view>
+    <input class="field" placeholder="先煎后焖，收汁入味" value="{{form.recipe}}" bindinput="handleRecipeInput" />
+    <view class="field-label">口味说明</view>
+    <input class="field" placeholder="咸鲜微甜，可备注少盐" value="{{form.tasteNote}}" bindinput="handleTasteInput" />
+    <view class="field-label">份量说明</view>
+    <input class="field" placeholder="家庭份 / 约3人" value="{{form.portionNote}}" bindinput="handlePortionInput" />
+    <view class="toggle-row">
+      <view>上架后食客可见</view>
+      <view class="status-pill">上架</view>
+    </view>
+    <button class="primary-button save-button" loading="{{saving}}" bindtap="saveDish">保存菜品</button>
+  </view>
+</view>

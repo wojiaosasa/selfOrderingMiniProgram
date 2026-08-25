@@ -1,0 +1,32 @@
+<view class="page">
+  <view class="screen-header">
+    <view class="kicker">厨房菜单</view>
+    <view class="title">我的菜品</view>
+    <button class="add-bubble" bindtap="goEdit">＋</button>
+  </view>
+  <view class="dish-tabs">
+    <view class="tab active">全部 12</view>
+    <view class="tab">上架 10</view>
+    <view class="tab">下架 2</view>
+  </view>
+  <view wx:if="{{loading}}" class="empty">加载中</view>
+  <view wx:elif="{{dishes.length === 0}}" class="empty">还没有菜品</view>
+  <view wx:else class="dish-list">
+    <view class="dish-item" wx:for="{{dishes}}" wx:key="id">
+      <image class="dish-image" src="{{item.imageUrl}}" mode="aspectFill" wx:if="{{item.imageUrl}}" />
+      <view class="dish-image placeholder {{item.swatchClass}}" wx:else>{{item.statusText}}</view>
+      <view class="dish-content">
+        <view class="dish-row">
+          <view class="dish-name">{{item.name}}</view>
+          <button class="round-action" data-dish-id="{{item.id}}" bindtap="editDish">＋</button>
+        </view>
+        <view class="dish-note">{{item.displayNote}} · {{item.categoryLabel}}</view>
+        <view class="dish-actions">
+          <button class="text-button" data-dish-id="{{item.id}}" bindtap="editDish">编辑</button>
+          <button class="text-button" data-dish-id="{{item.id}}" data-next-status="{{item.nextStatus}}" bindtap="toggleDishStatus">{{item.toggleText}}</button>
+        </view>
+      </view>
+    </view>
+  </view>
+  <button class="fixed-add" bindtap="goEdit">新增菜品</button>
+</view>

@@ -1,0 +1,14 @@
+<view class="page">
+  <view class="bind-hero">
+    <view class="back-mark" bindtap="goBack">‹</view>
+    <view class="title">绑定一位厨师</view>
+    <view class="subtitle">输入家人分享给你的绑定码，即可查看他的私房菜单。</view>
+  </view>
+  <view class="bind-card">
+    <view class="field-label">绑定码</view>
+    <input class="field" placeholder="输入绑定码" value="{{bindingCode}}" bindinput="onCodeInput" />
+    <button class="primary-button" loading="{{loading}}" disabled="{{loading}}" bindtap="submitBinding">确认绑定</button>
+  </view>
+  <view class="qr-label">或扫描二维码</view>
+  <view class="qr-card">QR</view>
+</view>

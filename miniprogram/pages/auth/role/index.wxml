@@ -1,0 +1,30 @@
+<view class="page role-page">
+  <view class="hero">
+    <view class="brand-mark">厨</view>
+    <view class="hero-title">今天吃点<text class="highlight">家里的味道</text></view>
+    <view class="hero-copy">面向家庭、熟人圈、小型私厨的微信点菜小程序。</view>
+  </view>
+  <view class="role-content">
+  <view class="role-header">
+    <view class="eyebrow">欢迎回来</view>
+    <view class="title">选择你的使用身份</view>
+  </view>
+  <button class="role-card chef-card" loading="{{loading}}" disabled="{{loading}}" bindtap="selectChef">
+    <view class="role-icon">厨</view>
+    <view class="role-text">
+      <view class="role-title">我是厨师</view>
+      <view class="role-copy">管理菜单，处理订单</view>
+    </view>
+    <view class="arrow">›</view>
+  </button>
+  <button class="role-card diner-card" loading="{{loading}}" disabled="{{loading}}" bindtap="selectDiner">
+    <view class="role-icon diner-icon">食</view>
+    <view class="role-text">
+      <view class="role-title">我是食客</view>
+      <view class="role-copy">浏览菜单，轻松下单</view>
+    </view>
+    <view class="arrow">›</view>
+  </button>
+  <view class="privacy-note">仅限家庭与熟人圈使用，菜单和订单对外不可见。</view>
+  </view>
+</view>

@@ -1,0 +1,77 @@
+.bind-hero {
+  margin-bottom: 73px;
+}
+
+.back-mark {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 28px;
+  color: #2e7865;
+  font-size: 26px;
+  line-height: 24px;
+}
+
+.subtitle {
+  width: 260px;
+  margin-top: 12px;
+}
+
+.bind-card {
+  box-sizing: border-box;
+  width: 349px;
+  height: 132px;
+  padding: 24px 14px 14px;
+  border: 1px solid #edf0eb;
+  border-radius: 18px;
+  background: #ffffff;
+}
+
+.field-label {
+  margin-bottom: 9px;
+  color: #23322f;
+  font-size: 12px;
+  line-height: 14px;
+}
+
+.field {
+  box-sizing: border-box;
+  width: 321px;
+  height: 44px;
+  margin-bottom: 10px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #f1eee6;
+  color: #23322f;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.primary-button {
+  width: 321px;
+  height: 24px;
+  border-radius: 7px;
+  font-size: 11px;
+  line-height: 24px;
+}
+
+.qr-label {
+  margin-top: 69px;
+  color: #82908a;
+  font-size: 11px;
+  line-height: 13px;
+  text-align: center;
+}
+
+.qr-card {
+  width: 90px;
+  height: 89px;
+  margin: 11px auto 0;
+  border-radius: 12px;
+  background: #f1eee6;
+  color: #2e7865;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 89px;
+  text-align: center;
+}

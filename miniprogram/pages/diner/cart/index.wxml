@@ -1,0 +1,36 @@
+<view class="page">
+  <view class="checkout-header">
+    <view class="back-mark" bindtap="goBack">‹</view>
+    <view>
+      <view class="title">确认这份点菜单</view>
+      <view class="subtitle" wx:if="{{chefName}}">{{chefName}} · {{totalText}}</view>
+    </view>
+  </view>
+  <view wx:if="{{items.length === 0}}" class="empty">还没有选择菜品</view>
+  <view wx:else>
+    <view class="cart-list">
+      <view class="cart-item" wx:for="{{items}}" wx:key="dishId">
+        <view class="item-main">
+          <view class="item-name">{{item.dish.name}}</view>
+          <view class="item-note">{{item.displayNote}}</view>
+        </view>
+        <view class="stepper">
+          <button class="step-button" data-dish-id="{{item.dish.id}}" bindtap="decrease">-</button>
+          <view class="quantity">{{item.quantity}}</view>
+          <button class="step-button" data-dish-id="{{item.dish.id}}" bindtap="increase">+</button>
+        </view>
+      </view>
+    </view>
+    <view class="form-card">
+      <view class="form-title">用餐信息</view>
+      <view class="meal-row">
+        <view>今天 · 18:30</view>
+        <view class="edit-text">修改</view>
+      </view>
+      <view class="input-label">订单备注</view>
+      <textarea class="textarea" placeholder="少放一点盐，家里老人吃" value="{{note}}" bindinput="handleNoteInput" />
+    </view>
+    <input class="phone-field" placeholder="联系电话 138 **** 5208" value="{{contactPhone}}" bindinput="handlePhoneInput" />
+  </view>
+  <button class="submit-button" loading="{{loading}}" bindtap="submitOrder">提交订单</button>
+</view>
